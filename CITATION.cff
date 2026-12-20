@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Replication code for: How Many Boards Should a Shariah Scholar Sit On?"
+type: software
+version: "1.0.0"
+date-released: "2026-12-21"
+license: MIT
+authors:
+  - family-names: Inandra
+    given-names: Athaillah Farrel
+    orcid: "https://orcid.org/0009-0005-5729-5457"
+    affiliation: "Universitas Pelita Harapan"
+keywords:
+  - Shariah governance
+  - certification
+  - auditor independence
+  - reputation
+  - standard setting
+  - AAOIFI

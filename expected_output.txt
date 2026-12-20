@@ -1,0 +1,29 @@
+Baseline (lambda=0.18, theta=0.42, Phi/r=0)
+  turning point (seats): 7
+  onset of non-concavity 1/(lambda sqrt(theta)): 8.57
+  second interior FOC root appears at n = 14
+  global maximiser = largest interior root at every n <= 60: True
+  capacity corner reached at n = 22
+
+Comparative statics (one parameter at a time)
+  theta=0.10: turning point 6, strict band None
+  theta=0.60: turning point 8, strict band (12, 60)
+  lambda=0.09: turning point 14
+  lambda=0.36: turning point 3
+  Phi/r=1: turning point 6 seats, n~ = 7, strict band None
+  Phi/r=2: turning point 6 seats, n~ = 8, strict band None
+  Phi/r=3: turning point 5 seats, n~ = 8, strict band None
+  Phi/r=5: turning point 5 seats, n~ = 10, strict band (11, 24)
+  Phi/r=8: turning point 5 seats, n~ = 13, strict band (6, 41)
+  band of full strictness first opens at Phi/r ~ 4.40
+
+Signs at n = 7 (chosen leniency)
+  raise theta: 0.8091 -> 0.7574
+  raise lam: 0.8091 -> 0.8111
+  raise Phi: 0.8091 -> 0.7711
+
+Limiting threshold theta* = s(l*) = 1/k
+  k=1.5: numerical 0.6667, closed form 0.6667
+  k=2.0: numerical 0.5000, closed form 0.5000
+  k=3.0: numerical 0.3333, closed form 0.3333
+  k=4.0: numerical 0.2500, closed form 0.2500
