@@ -1,0 +1,17 @@
+{
+  "title": "Replication code for: How Many Boards Should a Shariah Scholar Sit On?",
+  "upload_type": "software",
+  "description": "<p>Python code that computes the certifier's chosen leniency as a global maximiser on a 400,001-point grid under the functional forms and parameters of Appendix A of the working paper <em>How Many Boards Should a Shariah Scholar Sit On?</em> It reports every number quoted in Section 4 (turning points, onset of non-concavity, bands of full strictness, capacity corner, limiting thresholds) and draws Figure 1.</p>",
+  "creators": [
+    {
+      "name": "Inandra, Athaillah Farrel",
+      "affiliation": "Universitas Pelita Harapan",
+      "orcid": "0009-0005-5729-5457"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["Shariah governance", "certification", "auditor independence", "reputation", "standard setting", "AAOIFI"],
+  "language": "eng",
+  "version": "1.0.1"
+}
