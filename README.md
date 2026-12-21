@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/github/1504873511.svg)](https://doi.org/10.5281/zenodo.25466546)
 
-Code for the working paper *How Many Boards Should a Shariah Scholar Sit On?* by Athaillah Farrel Inandra (Universitas Pelita Harapan).
+Code for the paper *How Many Boards Should a Shariah Scholar Sit On?* by Athaillah Farrel Inandra (Universitas Pelita Harapan).
 
 The script solves the certifier's problem in Section 4 of the paper. For each portfolio size $n$ it evaluates the symmetric payoff
 
